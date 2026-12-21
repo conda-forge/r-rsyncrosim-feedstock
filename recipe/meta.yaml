@@ -4,7 +4,7 @@
 
 package:
   name: r-rsyncrosim
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -13,7 +13,7 @@ source:
   sha256: cb729312508d46583f7a42113c9560a60184278c7779029c9b5ae4520f86bc10
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
